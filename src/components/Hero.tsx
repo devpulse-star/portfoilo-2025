@@ -1,8 +1,8 @@
 import * as React from "react";
 import { useState, useEffect, useRef, useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import springHero from "../assets/spring-hero.jpg";
-import springHeroNight from "../assets/spring-hero-night.jpg";
+const springHero = "/spring-hero.jpg";
+const springHeroNight = "/spring-hero-night.jpg";
 import { useTheme } from "./ThemeProvider";
 
 // ─── Pink smoke spreading behind "Mizuki" ─────────────────────────────────────

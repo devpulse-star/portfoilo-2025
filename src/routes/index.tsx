@@ -17,8 +17,8 @@ import LoadingScreen from "../components/LoadingScreen";
 import ThemeToggle from "../components/ThemeToggle";
 import { PageBackground } from "../components/AnimatedBackground";
 import { useTheme } from "../components/ThemeProvider";
-import springHero from "../assets/spring-hero.jpg";
-import springHeroNight from "../assets/spring-hero-night.jpg";
+const springHero = "/spring-hero.jpg";
+const springHeroNight = "/spring-hero-night.jpg";
 
 export const Route = createFileRoute("/")({
   component: IndexPage,

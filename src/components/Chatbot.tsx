@@ -3,7 +3,7 @@ import { useState, useRef, useEffect } from "react";
 import { createPortal } from "react-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Send } from "lucide-react";
-import puppyImg from "../assets/puppy.png";
+const puppyImg = "/puppy.png";
 
 interface Message {
   role: "user" | "bot";

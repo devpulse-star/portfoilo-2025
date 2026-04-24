@@ -1,11 +1,11 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import SakuraBlossom from "./SakuraBlossom";
-import avatar1 from "../assets/avatar-1.jpg";
-import avatar2 from "../assets/avatar-2.jpg";
-import avatar3 from "../assets/avatar-3.jpg";
-import avatar4 from "../assets/avatar-4.jpg";
-import avatar5 from "../assets/avatar-5.jpg";
+const avatar1 = "/avatar-1.jpg";
+const avatar2 = "/avatar-2.jpg";
+const avatar3 = "/avatar-3.jpg";
+const avatar4 = "/avatar-4.jpg";
+const avatar5 = "/avatar-5.jpg";
 
 const feedbacks = [
   {

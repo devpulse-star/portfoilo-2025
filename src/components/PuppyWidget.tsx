@@ -1,4 +1,4 @@
-import puppy from "../assets/puppy.png";
+const puppy = "/puppy.png";
 
 const PuppyWidget = () => {
   const handleClick = () => {

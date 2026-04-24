@@ -21,8 +21,8 @@ import { ThemeProvider, useTheme } from "./components/ThemeProvider";
 import { TooltipProvider } from "./components/ui/tooltip";
 import { Toaster } from "./components/ui/toaster";
 import { Toaster as Sonner } from "./components/ui/sonner";
-import springHero from "./assets/spring-hero.jpg";
-import springHeroNight from "./assets/spring-hero-night.jpg";
+const springHero = "/spring-hero.jpg";
+const springHeroNight = "/spring-hero-night.jpg";
 
 const ScrollToTop = () => {
   const [visible, setVisible] = useState(false);

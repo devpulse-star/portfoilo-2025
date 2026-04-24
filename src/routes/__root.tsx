@@ -10,7 +10,7 @@ import { TooltipProvider } from "../components/ui/tooltip";
 import { Toaster } from "../components/ui/toaster";
 import { Toaster as Sonner } from "../components/ui/sonner";
 import { ThemeProvider } from "../components/ThemeProvider";
-import sakuraBranchUrl from "../assets/sakura-branch.png";
+const sakuraBranchUrl = "/sakura-branch.png";
 import appCss from "../index.css?url";
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
