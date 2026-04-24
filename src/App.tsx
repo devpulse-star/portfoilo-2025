@@ -2,6 +2,7 @@ import * as React from "react";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ChevronUp } from "lucide-react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import Hero from "./components/Hero";
 import AboutMe from "./components/AboutMe";
 import Experience from "./components/Experience";
@@ -121,6 +122,7 @@ export default function App() {
         <Toaster />
         <Sonner />
         <PortfolioPage />
+        <SpeedInsights />
       </TooltipProvider>
     </ThemeProvider>
   );
